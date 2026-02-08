@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  background-color: #f4d04e;
+  font-family: Arial, sans-serif;
+}
+.layout {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+.card {
+  background-color: #ffffff;
+  max-width: 380px;
+  width: 100%;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 8px 8px 0px #000000;
+}
+figure {
+  margin-bottom: 1.5rem;
+}
+
+figure img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+header span {
+  background-color: #f4d04e;
+  color: #000;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  display: inline-block;
+  margin-bottom: 0.75rem;
+}
+header p:first-of-type {
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+header h1 {
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+}
+
+header h1:hover {
+  color: #f4d04e;
+}
+header p:last-of-type {
+  color: #555;
+  line-height: 1.5;
+}
+footer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+footer img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+footer p {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
